@@ -1,0 +1,21 @@
+﻿# STM32CubeIDE build output
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.d
+*.o
+
+# CubeIDE metadata
+.metadata/
+RemoteSystemsTempFiles/
+
+# CubeMX backup
+*.bak
+
+# OS noise
+Thumbs.db
+desktop.ini
